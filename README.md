@@ -1,8 +1,8 @@
 # solana-paper-dec26-20261226
 
-![make.fun](https://img.shields.io/badge/make.fun-u--bryanphan--solana--1h--bar--paper--00ada55c-blue)
-![format](https://img.shields.io/badge/format-bars--replay%2Fv1-green)
-![license](https://img.shields.io/badge/license-MIT-lightgrey)
+[![make.fun · u-bryanphan-solana-1h-bar-paper-00ada55c](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/rma-wav/solana-paper-dec26-20261226/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/rma-wav/solana-paper-dec26-20261226/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
 
 Competition: `u-bryanphan-solana-1h-bar-paper-00ada55c` — solana-bars-1h,
 72h forward window, scored on net PnL versus baseline.
